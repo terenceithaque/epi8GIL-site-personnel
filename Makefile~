@@ -1,9 +1,11 @@
 PAGES_SRC := $(wildcard input/*.html)
-PAGES := $(subst input/,output/, $(PAGES_SRC))
+PAGES := $(subst input/,public/, $(PAGES_SRC))
 ASSETS_SRC := ./styles.css
+
 
 .PHONY: all clean
 
+all: public $(PAGES)
 
 $(PAGES): layout/before.html layout/after.html
 
@@ -17,5 +19,6 @@ public/%.html: input/%.html
 
 clean:
 	$(rm - rf public/*)
+
 
 

@@ -16,19 +16,18 @@ html {
 
 body main {
 
-        max-width:800px;
         margin: 45px 150px 75px 500px;
 
 }
 
 p {
-    font-family:"Josephin Sans";
+    font-family:"Josefin Sans";
 
 }
 
 li {
 
-    font-family: "Josephin Sans";
+    font-family: "Josefin Sans";
 
 }
 
@@ -103,5 +102,41 @@ footer {
 ::selection {
 
     background-color: rgb(255, 127, 80);
+
+}
+
+@media screen and (max-width: 800px) {
+
+    body main {
+
+          margin: 0px 0px 0px 0px;
+
+    }
+    
+    .title {
+
+        font-family: "Sans Serif";
+        font-size: 20px;
+    }
+    
+    .paragraph_title {
+
+        font-family: "Sans Serif";
+        font-style: Italic;
+        font-size: 15px;
+    }
+
+
+    .navigation {
+        display: inline;
+        bottom-margin: 25px;
+    }
+
+    .current {
+
+        backround-color: --accent-color;
+
+    }
+
 
 }
