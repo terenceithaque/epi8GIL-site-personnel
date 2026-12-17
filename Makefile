@@ -18,7 +18,7 @@ public/%.html: input/%.html
 	./building/build.sh
 
 clean:
-	$(rm - rf public/*)
+	rm -rf public
 
 
 
