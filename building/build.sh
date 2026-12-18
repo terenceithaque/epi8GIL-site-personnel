@@ -23,7 +23,6 @@ function error {
 
 # Vérifier l'existence des dossiers requis
 test -d input/ || error "Aucun dossier input pour extraire les fichiers."
-test -d output/ || mkdir output
 test -d layout/ || error "Aucun dossier layout pour extraire les fichiers."
 
 
